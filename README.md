@@ -1,6 +1,6 @@
 # Pakkahwat Chuesaard
 
-Software engineer, 5 years. I build and run the internal systems a business actually depends on — stock verification across a national branch network, an auction platform wired directly into Oracle ERP, and the sync that keeps them fed.
+Software engineer, 6 years. I build and run the internal systems a business actually depends on — stock verification across a national branch network, an auction platform wired directly into Oracle ERP, and the sync that keeps them fed.
 
 Based in Ayutthaya, Thailand. Open to remote and hybrid roles.
 
@@ -73,13 +73,13 @@ A loan system for the tables, chairs and tents a local community lends out for e
 
 ## Work I cannot open-source, but can walk you through
 
-**Check Stock** — replaced manual branch-by-branch stock counts across a national retail network with automated 24/7 random verification.
+**Check Stock** — rebuilt from the ground up so branches nationwide can scan and count their own stock at any time, without waiting on each other.
 `PHP` `Vue` `Nuxt` `MySQL` `Cron`
 
 **Project M** — auction and foreclosed-asset management, designed from the business process up. Replaced hand-keyed Oracle entry with direct ERP integration and cleared a standing backlog.
 `PHP` `Vue` `Nuxt` `Oracle ERP` `SQL Server`
 
-**ERP Connect** — bidirectional data sync between internal systems and Oracle ERP, delivered into a system already in daily use without downtime.
+**ERP Connect** — bidirectional data sync between internal systems and Oracle ERP, updated while people kept using it every day, with changes tested on a separate dev server first.
 `PHP` `Oracle ERP` `REST API`
 
 ---
@@ -100,7 +100,7 @@ A loan system for the tables, chairs and tents a local community lends out for e
 
 ## How I work with AI coding tools
 
-I use Claude Code and Gemini daily, and I run Gemini as an automated reviewer on every merge request in our GitLab pipeline.
+I use Claude Code and Gemini daily, and I helped other projects at my last company adopt Gemini for code review.
 
 I treat generated code the way I treat any other contribution: I read it, I check what it touches, and I make sure I can explain it before it merges. The parts of Pundit that matter most — the deadline guard, the RLS policy, the idempotent scorer — carry comments explaining *why* they are written that way, because the reasoning is the part that has to survive after the code is forgotten. On PDF Tools the rule was numbers over impressions: a change to the Word converter counted only if the scorer said it helped.
 
